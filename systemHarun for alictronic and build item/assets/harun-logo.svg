@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 620" role="img" aria-labelledby="title desc">
+  <title id="title">لۆگۆی پێشەنگای هارون</title>
+  <desc id="desc">خانووی سوور بە سەربانی شین و نیشانەی کێبڵ و گڵۆپ.</desc>
+  <rect width="620" height="620" fill="#ffffff"/>
+  <path d="M56 144 284 18c16-9 36-9 52 0l228 126c19 11 26 35 15 54-11 20-36 27-55 16L310 96 96 214c-19 11-44 4-55-16-11-19-4-43 15-54Z" fill="#30309a"/>
+  <path d="M84 198 310 72l226 126v260c0 28-22 50-50 50H134c-28 0-50-22-50-50V198Z" fill="#ed1c24"/>
+  <path d="M175 363c-43-43-43-112 0-155 43-43 112-43 155 0l136 136c23 23 60 23 83 0s23-60 0-83c-22-22-58-23-81-2l-26 26-31-31 26-26c40-39 104-38 143 1 40 40 40 104 0 144-40 40-104 40-144 0L300 238c-25-25-66-25-91 0s-25 66 0 91c25 25 66 25 91 0l53-53 31 31-53 53c-43 43-113 43-156 3Z" fill="#fff"/>
+  <path d="M234 287c-12 12-12 31 0 43l-29 29c-27-28-27-73 0-101l39 39-10-10Z" fill="#fff"/>
+  <path d="M255 227 201 281l-18-18 54-54c5-5 13-5 18 0s5 13 0 18Z" fill="#fff"/>
+  <rect x="173" y="234" width="78" height="26" rx="13" transform="rotate(-45 173 234)" fill="#fff"/>
+  <circle cx="194" cy="348" r="13" fill="#fff"/>
+  <path d="M461 220c39 0 70 31 70 70 0 29-17 54-42 65v29h-56v-29c-25-11-42-36-42-65 0-39 31-70 70-70Z" fill="#fff"/>
+  <path d="M444 298h24l-9 34 34-50h-25l8-32-32 48Z" fill="#ed1c24"/>
+  <rect x="429" y="382" width="64" height="16" rx="8" fill="#fff"/>
+  <rect x="434" y="404" width="54" height="15" rx="7.5" fill="#fff"/>
+  <rect x="442" y="425" width="38" height="13" rx="6.5" fill="#fff"/>
+  <rect x="0" y="522" width="620" height="98" fill="#30309a"/>
+  <text x="310" y="592" text-anchor="middle" font-size="70" font-weight="800" font-family="Arial, Tahoma, 'Noto Sans Arabic', sans-serif" fill="#fff" direction="rtl" unicode-bidi="bidi-override">پێشەنگای هارون</text>
+</svg>
